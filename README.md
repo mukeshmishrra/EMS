@@ -1,59 +1,40 @@
-# EMS
+Project name: "EMS" -- Employee management system  
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.13.
+Description 
+Employee management system crud app with advance featues in angular 21
 
-## Development server
+Create operation
+Read operation
+update operation
+delete operation
 
-To start a local development server, run:
+2. Login with jwt token | logout 
 
-```bash
-ng serve
-```
+3. router protecting feature integration :   Route guard, auth guard 
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+4. interceptor 
 
-## Code scaffolding
+5. industry approach project folder structure setup 
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+6. Routing concept 
 
-```bash
-ng generate component component-name
-```
+Here i will make sure that everything feature here will use during this project that will be most useful to the realtime project.
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
 
-```bash
-ng generate --help
-```
+Day-1 |   Installation and setup 
 
-## Building
+ # install latest node version from the browser.
+ # check the node and npm version -->  node -v   |   npm -v 
+ 
+ # How to create new project ??
+  open terminal and install angular as globally 
+  npm install -g @angular/cli 
 
-To build the project run:
+   create new project ??
+   command :    ng new project_name 
+   example :    ng new EMS
 
-```bash
-ng build
-```
+ # How to run the project in angular ??
+   ng serve 
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+Day-2 Folder setup 
